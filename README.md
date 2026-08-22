@@ -1,6 +1,8 @@
-## Hi there 👋
+## Intro
 I am HarrisIllust, or ハリスヒロ, I fully work as an Illustrator, Manga Artist, Writer for The Embodiment of Sins.
-I am currently working on Miss Manager Misadventure on Godot.
+
+## Currently working
+***Miss Manager Misadventure*** (Godot)
 
 <!--
 **harrishero10/harrishero10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
