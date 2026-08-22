@@ -2,12 +2,11 @@
 I am HarrisIllust, or ハリスヒロ, I fully work as an Illustrator, Manga Artist, Writer for The Embodiment of Sins.
 You can check me out mainly on my [Pixiv](https://www.pixiv.net/en/users/32678331)
 *But the drawings isn't the main topic here, is it not?*
-*I
-
-## Currently working
-***Miss Manager Misadventure*** (Godot)
+*It doesn't matter, it's just for me to express myself*
 
 ---
+## Currently working
+***Miss Manager Misadventure*** (Godot)
 ## Tools and Skills
 ### Game Development
 - **Godot** (GDScript)
