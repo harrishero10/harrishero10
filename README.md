@@ -6,6 +6,7 @@ You can check me out mainly on my [Pixiv](https://www.pixiv.net/en/users/3267833
 
 ## Currently working
 ***Miss Manager Misadventure*** (Godot)
+
 ---
 ## Tools and Skills
 ### Game Development
